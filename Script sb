@@ -12,7 +12,7 @@ os.remove(trash)
   end
 
 
-if os.date("%Y%m%d") > "XXXXXXXX" then
+if os.date("%Y%m%d") > "20251230" then
 hh= gg.alert("⚠️Sᴄʀɪᴘᴛ Exᴘɪʀᴇᴅ⚠️")
 os.exit()
 end
